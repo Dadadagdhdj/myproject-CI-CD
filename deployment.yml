@@ -14,6 +14,6 @@ spec:
     spec:
       containers:
       - name: nginx
-        image: <your-dockerhub-username>/nginx-cicd:latest
+        image: aditya577/myappimg:latest
         ports:
         - containerPort: 80
